@@ -11,3 +11,5 @@ Live site: https://weber-county-hive.github.io/then-and-now/
 - `ogden-water-then-and-now.html` — Ogden's Water, Then and Now
 
 All posted Oct. 18, 2026.
+
+The front page also holds the dated **From the Archive** entries (then, now, next) from each week's Sunday Buzz, starting Nov. 15, 2026.
